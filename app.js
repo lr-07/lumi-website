@@ -7,7 +7,7 @@
    例如：const FORM_ENDPOINT = "https://formspree.io/f/xxxxxxxx";
    留空 "" 时为演示模式：提交内容存到浏览器 localStorage。
    ========================================================= */
-const FORM_ENDPOINT = ""; // ← 填入你的表单服务地址，例如 Formspree
+const FORM_ENDPOINT = "https://formspree.io/f/mkodlndj"; // LUMI 等待名单/联系表单 → Formspree 真实收件
 
 const i18n = {
   zh: {
